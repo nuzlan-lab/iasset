@@ -1,0 +1,6 @@
+{
+  "name": "IASS KUALANAMU ASSET MANAGEMENT SYSTEM",
+  "description": "Sistem Manajemen Aset Terpadu Bandara Internasional Kualanamu (IASSET) - Asset Registry, Maintenance SLA, Work Order, Inspection QC, QR Code, dan Executive Analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
